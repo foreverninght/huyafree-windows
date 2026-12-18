@@ -1,6 +1,6 @@
-# 虎牙纯净版 Windows
+# 虎牙纯净版 Windows 1.1.9
 
-Windows 10 / 11 x64 独立桌面客户端。1.1.8 修正旧断线界面回调清掉新连接弹幕的短暂丢包；更新失败显示深层 TLS / 代理原因，并补充固定有限的播放与弹幕现场诊断。尚未确认或解决用户 3060 笔记本长期卡顿、永久弹幕消失或远端 TLS 握手根因。使用 WPF、WPF-UI 4.3.0、.NET 8 与 LibVLCSharp.WPF 3.10.2，自包含 x64 运行环境；独立仓库 foreverninght/huyafree-windows。
+Windows 10 / 11 x64 独立桌面客户端。1.1.9 修复点击关闭窗口时的异常，保留异步停止和释放播放器；沿用 1.1.8 的弹幕断线修复、更新错误详情与有限现场诊断。尚未确认或解决用户 3060 笔记本长期卡顿、永久弹幕消失或远端 TLS 握手根因。使用 WPF、WPF-UI 4.3.0、.NET 8 与 LibVLCSharp.WPF 3.10.2，自包含 x64 运行环境；独立仓库 foreverninght/huyafree-windows。
 
 ## 花屏现场与兼容播放
 
